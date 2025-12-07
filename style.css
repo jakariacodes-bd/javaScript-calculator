@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url(pexels-achim-bongard-87217-352096.jpg);
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.calculatorBody {
+    width: 300px;
+    height: 370px;
+    margin: 80px auto 20px auto;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid black;
+}
+
+td input{
+    text-align: center;
+    color: black;
+    border: 1px solid black;
+    width: 68px;
+    height: 45px;
+    margin: 2px;
+    border-radius: 5px;
+}
+#myResult {
+    width: 290px;
+    height: 70px;
+    margin-top: 5px;
+    pointer-events: none;
+}
+.table_one {
+    margin-top: 0px;
+}
+.table_two {
+    margin-top: 5px;
+}
+h6 {
+    padding-top: 5px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.3);
+}
+td input:hover {
+    background-color: rgba(255, 255, 255, 0.981);
+}
+hr {
+    padding: 1px;
+    background-color: black;
+}
